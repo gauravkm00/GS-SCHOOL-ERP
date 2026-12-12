@@ -1,0 +1,39 @@
+
+# React Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Python Backend
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+
+# Database
+backend/db.sqlite3
+*.sqlite3
+*.db
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Django generated files
+backend/media/
+backend/staticfiles/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

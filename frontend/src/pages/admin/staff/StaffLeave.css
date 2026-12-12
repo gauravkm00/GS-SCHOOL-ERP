@@ -1,0 +1,1055 @@
+/* =========================================================
+   STAFF LEAVE MANAGEMENT
+   Soft UI Dashboard Styles
+========================================================= */
+
+.staff-leave-page {
+  padding: 1.5rem 0;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.staff-leave-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.staff-leave-header h4 {
+  color: #344767;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.staff-leave-header p {
+  color: #8392ab;
+}
+
+
+/* =========================================================
+   ALERTS
+========================================================= */
+
+.leave-alert {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 0;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  box-shadow:
+    0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.leave-alert .btn-close {
+  margin-left: auto;
+}
+
+
+/* =========================================================
+   STAT CARDS
+========================================================= */
+
+.leave-stat-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 105px;
+  padding: 1.25rem;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.04),
+    0 1px 3px rgba(0, 0, 0, 0.03);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.leave-stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.leave-stat-icon {
+  width: 52px;
+  height: 52px;
+  min-width: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.85rem;
+  color: #fff;
+  font-size: 1.25rem;
+  box-shadow:
+    0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.leave-stat-icon.total {
+  background: linear-gradient(
+    135deg,
+    #7928ca,
+    #ff0080
+  );
+}
+
+.leave-stat-icon.pending {
+  background: linear-gradient(
+    135deg,
+    #fb8c00,
+    #ffb300
+  );
+}
+
+.leave-stat-icon.approved {
+  background: linear-gradient(
+    135deg,
+    #17c964,
+    #22c55e
+  );
+}
+
+.leave-stat-icon.rejected {
+  background: linear-gradient(
+    135deg,
+    #ea0606,
+    #f53939
+  );
+}
+
+.leave-stat-card p {
+  margin: 0 0 0.2rem;
+  color: #8392ab;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.leave-stat-card h5 {
+  margin: 0;
+  color: #344767;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   FILTER CARD
+========================================================= */
+
+.leave-filter-card {
+  border: 0;
+  border-radius: 1rem;
+  overflow: visible;
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.leave-filter-card .card-body {
+  padding: 1.25rem;
+}
+
+.leave-filter-card .form-label {
+  margin-bottom: 0.45rem;
+  color: #344767;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.leave-filter-card .form-control,
+.leave-filter-card .form-select {
+  min-height: 43px;
+  border: 1px solid #d2d6da;
+  border-radius: 0.65rem;
+  color: #344767;
+  font-size: 0.8rem;
+  box-shadow: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.leave-filter-card .form-control:focus,
+.leave-filter-card .form-select:focus {
+  border-color: #7928ca;
+  box-shadow:
+    0 0 0 2px rgba(121, 40, 202, 0.08);
+}
+
+.leave-search {
+  position: relative;
+}
+
+.leave-search > i {
+  position: absolute;
+  top: 50%;
+  left: 0.9rem;
+  z-index: 2;
+  transform: translateY(-50%);
+  color: #8392ab;
+  font-size: 0.85rem;
+}
+
+.leave-search .form-control {
+  padding-left: 2.35rem;
+}
+
+
+/* =========================================================
+   TABLE CARD
+========================================================= */
+
+.leave-table-card {
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.leave-table-card .card-header {
+  background: #fff;
+  border-bottom: 1px solid #f0f2f5;
+  padding: 1.25rem 1.25rem 1rem;
+}
+
+.leave-table-card .card-header h6 {
+  color: #344767;
+  font-weight: 700;
+}
+
+.leave-table-card .card-body {
+  background: #fff;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.leave-table-card .table {
+  min-width: 980px;
+}
+
+.leave-table-card .table thead th {
+  padding: 0.9rem 1.25rem;
+  background: #fafafa;
+  border-bottom: 1px solid #f0f2f5;
+  color: #8392ab;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.leave-table-card .table tbody td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #f0f2f5;
+  color: #344767;
+  vertical-align: middle;
+}
+
+.leave-table-card .table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.leave-table-card .table tbody tr:hover {
+  background: #fafbff;
+}
+
+.leave-table-card .table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+
+/* =========================================================
+   STAFF CELL
+========================================================= */
+
+.leave-staff {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 190px;
+}
+
+.leave-avatar {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.7rem;
+  background: linear-gradient(
+    135deg,
+    #7928ca,
+    #ff0080
+  );
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow:
+    0 3px 8px rgba(121, 40, 202, 0.2);
+}
+
+
+/* =========================================================
+   DAYS BADGE
+========================================================= */
+
+.days-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 65px;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.5rem;
+  background: #f4f6f8;
+  color: #344767;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+========================================================= */
+
+.leave-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 82px;
+  padding: 0.38rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.leave-status.pending {
+  background: rgba(251, 140, 0, 0.1);
+  color: #f57c00;
+}
+
+.leave-status.approved {
+  background: rgba(23, 201, 100, 0.1);
+  color: #18a957;
+}
+
+.leave-status.rejected {
+  background: rgba(234, 6, 6, 0.1);
+  color: #e53935;
+}
+
+.leave-status.cancelled {
+  background: rgba(131, 146, 171, 0.12);
+  color: #67748e;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.leave-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.35rem;
+}
+
+.action-btn {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #f8f9fa;
+  font-size: 0.8rem;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.action-btn.view {
+  color: #17c1e8;
+}
+
+.action-btn.view:hover {
+  background: rgba(23, 193, 232, 0.1);
+}
+
+.action-btn.edit {
+  color: #7928ca;
+}
+
+.action-btn.edit:hover {
+  background: rgba(121, 40, 202, 0.1);
+}
+
+.action-btn.delete {
+  color: #ea0606;
+}
+
+.action-btn.delete:hover {
+  background: rgba(234, 6, 6, 0.1);
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.leave-loading {
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 3rem 1rem;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.leave-empty {
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.leave-empty-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  background: #f5f7fa;
+  color: #8392ab;
+  font-size: 1.5rem;
+}
+
+.leave-empty h6 {
+  color: #344767;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+.leave-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-top: 1px solid #f0f2f5;
+  background: #fff;
+}
+
+.leave-pagination span {
+  color: #8392ab;
+  font-size: 0.75rem;
+}
+
+.leave-pagination strong {
+  color: #344767;
+}
+
+
+/* =========================================================
+   MODAL BACKDROP
+========================================================= */
+
+.leave-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1055;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(20, 25, 35, 0.58);
+  backdrop-filter: blur(5px);
+  animation: leaveFadeIn 0.2s ease;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.leave-modal {
+  width: 100%;
+  max-width: 850px;
+  max-height: calc(100vh - 3rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 1.15rem;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.18);
+  animation: leaveModalIn 0.25s ease;
+}
+
+.leave-view-modal {
+  max-width: 760px;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.leave-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.35rem 1.5rem;
+  border-bottom: 1px solid #f0f2f5;
+  background: #fff;
+}
+
+.leave-modal-header h5 {
+  color: #344767;
+  font-weight: 700;
+}
+
+.leave-modal-close {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 0.65rem;
+  background: #f5f6f8;
+  color: #67748e;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.leave-modal-close:hover {
+  background: #f0f2f5;
+  color: #344767;
+}
+
+
+/* =========================================================
+   MODAL BODY
+========================================================= */
+
+.leave-modal-body {
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+.leave-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.leave-modal-body::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+.leave-modal-body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #d2d6da;
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.leave-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid #f0f2f5;
+  color: #344767;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.leave-section-title i {
+  color: #7928ca;
+  font-size: 1rem;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.leave-modal .form-label {
+  margin-bottom: 0.45rem;
+  color: #344767;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.leave-modal .form-control,
+.leave-modal .form-select {
+  min-height: 44px;
+  border: 1px solid #d2d6da;
+  border-radius: 0.65rem;
+  color: #344767;
+  font-size: 0.8rem;
+  box-shadow: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.leave-modal textarea.form-control {
+  min-height: auto;
+  resize: vertical;
+}
+
+.leave-modal .form-control:focus,
+.leave-modal .form-select:focus {
+  border-color: #7928ca;
+  box-shadow:
+    0 0 0 2px rgba(121, 40, 202, 0.08);
+}
+
+.leave-modal .form-control::placeholder {
+  color: #adb5bd;
+}
+
+.required {
+  margin-left: 3px;
+  color: #ea0606;
+}
+
+
+/* =========================================================
+   DAYS PREVIEW
+========================================================= */
+
+.leave-days-preview {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.65rem;
+  background: linear-gradient(
+    135deg,
+    rgba(121, 40, 202, 0.08),
+    rgba(255, 0, 128, 0.06)
+  );
+  color: #7928ca;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   MODAL FOOTER
+========================================================= */
+
+.leave-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.65rem;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #f0f2f5;
+  background: #fff;
+}
+
+
+/* =========================================================
+   VIEW PROFILE
+========================================================= */
+
+.leave-view-profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding: 1rem;
+  border-radius: 0.9rem;
+  background: linear-gradient(
+    135deg,
+    rgba(121, 40, 202, 0.06),
+    rgba(255, 0, 128, 0.035)
+  );
+}
+
+.leave-view-avatar {
+  width: 56px;
+  height: 56px;
+  min-width: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.9rem;
+  background: linear-gradient(
+    135deg,
+    #7928ca,
+    #ff0080
+  );
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  box-shadow:
+    0 5px 15px rgba(121, 40, 202, 0.2);
+}
+
+.leave-view-profile h5 {
+  color: #344767;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   DETAIL BOX
+========================================================= */
+
+.leave-detail-box {
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #f0f2f5;
+  border-radius: 0.75rem;
+  background: #fafbfc;
+}
+
+.leave-detail-box span {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #8392ab;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.leave-detail-box strong {
+  display: block;
+  color: #344767;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.leave-detail-box strong.normal-text {
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+
+/* =========================================================
+   DELETE MODAL
+========================================================= */
+
+.leave-delete-modal {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  border-radius: 1.15rem;
+  background: #fff;
+  text-align: center;
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.18);
+  animation: leaveModalIn 0.25s ease;
+}
+
+.delete-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: rgba(234, 6, 6, 0.08);
+  color: #ea0606;
+  font-size: 1.35rem;
+}
+
+.leave-delete-modal h5 {
+  margin-bottom: 0.5rem;
+  color: #344767;
+  font-weight: 700;
+}
+
+.leave-delete-modal p {
+  line-height: 1.6;
+}
+
+.delete-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+
+/* =========================================================
+   BUTTON POLISH
+========================================================= */
+
+.staff-leave-page .btn {
+  border-radius: 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.staff-leave-page .btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.staff-leave-page .btn.bg-gradient-primary {
+  box-shadow:
+    0 4px 10px rgba(121, 40, 202, 0.18);
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes leaveFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes leaveModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 991.98px) {
+
+  .staff-leave-page {
+    padding: 1rem 0;
+  }
+
+  .leave-stat-card {
+    min-height: 95px;
+  }
+
+  .leave-modal-backdrop {
+    padding: 1rem;
+  }
+
+  .leave-modal {
+    max-height: calc(100vh - 2rem);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767.98px) {
+
+  .staff-leave-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .staff-leave-header .btn {
+    width: 100%;
+  }
+
+  .leave-stat-card {
+    min-height: 88px;
+    padding: 1rem;
+  }
+
+  .leave-stat-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    font-size: 1rem;
+  }
+
+  .leave-stat-card h5 {
+    font-size: 1.15rem;
+  }
+
+  .leave-filter-card .card-body {
+    padding: 1rem;
+  }
+
+  .leave-table-card .card-header {
+    padding: 1rem;
+  }
+
+  .leave-table-card .card-header > div {
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .leave-pagination {
+    justify-content: center;
+  }
+
+  .leave-modal-backdrop {
+    align-items: flex-start;
+    padding: 0.75rem;
+    overflow-y: auto;
+  }
+
+  .leave-modal {
+    max-height: none;
+    margin: 0;
+    border-radius: 1rem;
+  }
+
+  .leave-modal-header {
+    padding: 1rem;
+  }
+
+  .leave-modal-body {
+    padding: 1rem;
+  }
+
+  .leave-modal-footer {
+    padding: 0.9rem 1rem;
+  }
+
+  .leave-view-profile {
+    padding: 0.85rem;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+  .staff-leave-header h4 {
+    font-size: 1.1rem;
+  }
+
+  .staff-leave-header p {
+    font-size: 0.72rem;
+  }
+
+  .leave-stat-card {
+    gap: 0.75rem;
+  }
+
+  .leave-stat-card p {
+    font-size: 0.7rem;
+  }
+
+  .leave-stat-card h5 {
+    font-size: 1.05rem;
+  }
+
+  .leave-modal-header h5 {
+    font-size: 1rem;
+  }
+
+  .leave-modal-footer {
+    flex-direction: column-reverse;
+  }
+
+  .leave-modal-footer .btn {
+    width: 100%;
+  }
+
+  .leave-delete-modal {
+    padding: 1.5rem;
+  }
+
+  .delete-actions {
+    flex-direction: column-reverse;
+  }
+
+  .delete-actions .btn {
+    width: 100%;
+  }
+
+  .leave-view-profile {
+    align-items: flex-start;
+  }
+
+  .leave-view-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .leave-stat-card,
+  .action-btn,
+  .staff-leave-page .btn,
+  .leave-modal,
+  .leave-delete-modal {
+    transition: none;
+    animation: none;
+  }
+
+}

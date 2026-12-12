@@ -1,0 +1,2383 @@
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  background-color: #f8f9fa;
+}
+/* =========================================================
+   GS SCHOOL ERP - SIDEBAR
+========================================================= */
+
+.sidenav {
+  width: 270px !important;
+  background: #ffffff !important;
+  box-shadow:
+    0 0 2rem 0 rgba(136, 152, 170, 0.15) !important;
+  overflow: hidden;
+}
+
+.sidenav .navbar-nav {
+  padding-bottom: 20px;
+}
+
+.sidenav .navbar-collapse {
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+
+.sidenav .navbar-collapse::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidenav .navbar-collapse::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidenav .navbar-collapse::-webkit-scrollbar-thumb {
+  background: #d8dce6;
+  border-radius: 10px;
+}
+
+/* Brand */
+
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #5e72e4,
+    #825ee4
+  );
+  color: #fff;
+  font-size: 19px;
+  box-shadow: 0 5px 15px rgba(94, 114, 228, 0.3);
+}
+
+.brand-title {
+  display: block;
+  color: #344767;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.brand-subtitle {
+  color: #8392ab;
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+/* Mobile Close */
+
+.sidebar-close {
+  border: 0;
+  background: transparent;
+  color: #8392ab;
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  font-size: 16px;
+}
+
+/* School Profile */
+
+.school-profile {
+  display: flex;
+  align-items: center;
+  padding: 11px;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    #f8f9ff,
+    #f4f5ff
+  );
+  border: 1px solid #eef0fa;
+}
+
+.school-avatar {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: linear-gradient(
+    135deg,
+    #5e72e4,
+    #825ee4
+  );
+  color: #fff;
+  font-size: 17px;
+}
+
+.school-info {
+  margin-left: 10px;
+  min-width: 0;
+}
+
+.school-info h6 {
+  color: #344767;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.school-info span {
+  color: #8392ab;
+  font-size: 10px;
+}
+
+.school-info span i {
+  color: #2dce89;
+  font-size: 6px;
+}
+
+.school-arrow {
+  margin-left: auto;
+  color: #8392ab;
+  font-size: 11px;
+}
+
+/* Search */
+
+.sidebar-search {
+  height: 42px;
+  border-radius: 11px;
+  background: #f8f9fa;
+  border: 1px solid #edf0f5;
+  display: flex;
+  align-items: center;
+  padding: 0 11px;
+}
+
+.sidebar-search > i {
+  color: #8392ab;
+  font-size: 14px;
+}
+
+.sidebar-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  padding: 0 9px;
+  color: #344767;
+  font-size: 12px;
+}
+
+.sidebar-search input::placeholder {
+  color: #adb5bd;
+}
+
+.search-shortcut {
+  width: 21px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: #fff;
+  border: 1px solid #e9ecef;
+  color: #8392ab;
+  font-size: 11px;
+}
+
+/* Section headings */
+
+.sidebar-section {
+  padding: 18px 12px 7px !important;
+}
+
+.sidebar-section span {
+  color: #a0aec0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Menu */
+
+.sidenav .nav-link {
+  min-height: 43px;
+  margin: 2px 0;
+  padding: 7px 10px !important;
+  border-radius: 10px;
+  color: #67748e;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.sidenav .nav-link:hover {
+  background: #f7f8fc;
+  color: #5e72e4;
+  transform: translateX(2px);
+}
+
+.sidenav .nav-link.active {
+  background: linear-gradient(
+    135deg,
+    #5e72e4 0%,
+    #825ee4 100%
+  );
+  color: #fff !important;
+  box-shadow:
+    0 5px 12px rgba(94, 114, 228, 0.25);
+}
+
+.sidenav .nav-link.active .nav-link-text {
+  color: #fff;
+  font-weight: 700;
+}
+
+.sidenav .nav-link.active .sidebar-icon {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
+
+.sidebar-icon {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f7fb;
+  color: #67748e;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.nav-link-text {
+  margin-left: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Badge */
+
+.sidenav .badge {
+  font-size: 8px;
+  padding: 4px 7px;
+}
+
+/* Help Card */
+
+.sidebar-help {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 15px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(94, 114, 228, 0.96),
+      rgba(130, 94, 228, 0.96)
+    );
+  position: relative;
+  overflow: hidden;
+}
+
+.sidebar-help::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  right: -35px;
+  top: -35px;
+}
+
+.help-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.help-content h6 {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.help-content p {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 9px;
+  margin-bottom: 11px;
+}
+
+.sidebar-help .btn-white {
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 8px;
+  color: #5e72e4;
+}
+
+/* Version */
+
+.sidebar-version {
+  display: flex;
+  justify-content: space-between;
+  padding: 11px 2px 0;
+  color: #adb5bd;
+  font-size: 9px;
+}
+
+/* Mobile */
+
+@media (max-width: 1199.98px) {
+  .sidenav {
+    z-index: 1050;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .sidenav {
+    margin-left: 10px !important;
+  }
+}
+
+/* =========================================================
+   GS SCHOOL ERP - LOGOUT BUTTON
+   ========================================================= */
+
+.gs-logout-btn {
+  width: 100%;
+  height: 46px;
+  margin-top: 12px;
+  padding: 0 13px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #ffe1e5;
+  border-radius: 12px;
+  background: #fff7f8;
+  color: #f5365c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gs-logout-btn:hover {
+  background: #fff0f2;
+  border-color: #ffcbd3;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(245, 54, 92, 0.10);
+}
+
+.gs-logout-icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #ffe8ec;
+  color: #f5365c;
+  font-size: 13px;
+}
+
+.gs-logout-text {
+  margin-left: 10px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.gs-logout-arrow {
+  margin-left: auto;
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+
+/* =========================================================
+   LOGOUT CONFIRMATION OVERLAY
+   ========================================================= */
+
+.gs-logout-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(5px);
+  animation: gsLogoutOverlay 0.2s ease;
+}
+
+@keyframes gsLogoutOverlay {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* =========================================================
+   LOGOUT MODAL
+   ========================================================= */
+
+.gs-logout-modal {
+  position: relative;
+  width: 100%;
+  max-width: 410px;
+  padding: 30px 28px 25px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #edf0f5;
+  border-radius: 20px;
+  box-shadow: 0 25px 70px rgba(15, 23, 42, 0.22);
+  animation: gsLogoutModal 0.25s ease;
+}
+
+@keyframes gsLogoutModal {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* Close */
+
+.gs-logout-close {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 9px;
+  background: #f8f9fc;
+  color: #8392ab;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gs-logout-close:hover {
+  background: #fff0f2;
+  color: #f5365c;
+}
+
+
+/* Modal Icon */
+
+.gs-logout-modal-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: #fff0f2;
+  color: #f5365c;
+  font-size: 25px;
+  box-shadow: 0 8px 25px rgba(245, 54, 92, 0.12);
+}
+
+.gs-logout-modal h5 {
+  margin: 0;
+  color: #344767;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.gs-logout-modal p {
+  margin: 9px auto 24px;
+  max-width: 310px;
+  color: #8392ab;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.gs-logout-modal p strong {
+  color: #344767;
+}
+
+
+/* Modal Buttons */
+
+.gs-logout-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.gs-logout-cancel,
+.gs-logout-confirm {
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gs-logout-cancel {
+  min-width: 100px;
+  border: 1px solid #e9ecef;
+  background: #ffffff;
+  color: #67748e;
+}
+
+.gs-logout-cancel:hover {
+  background: #f8f9fc;
+  border-color: #dfe3ea;
+}
+
+.gs-logout-confirm {
+  min-width: 125px;
+  border: 0;
+  background: linear-gradient(135deg, #f5365c, #f56075);
+  color: #ffffff;
+  box-shadow: 0 7px 18px rgba(245, 54, 92, 0.22);
+}
+
+.gs-logout-confirm:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 9px 22px rgba(245, 54, 92, 0.30);
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+  .gs-logout-modal {
+    max-width: 350px;
+    padding: 27px 20px 22px;
+    border-radius: 17px;
+  }
+
+  .gs-logout-modal-icon {
+    width: 58px;
+    height: 58px;
+    font-size: 22px;
+  }
+
+  .gs-logout-modal h5 {
+    font-size: 15px;
+  }
+
+  .gs-logout-modal p {
+    font-size: 10px;
+  }
+
+  .gs-logout-actions {
+    gap: 8px;
+  }
+
+  .gs-logout-cancel,
+  .gs-logout-confirm {
+    height: 40px;
+    padding: 0 14px;
+    font-size: 9px;
+  }
+}
+
+/* =========================================================
+   GS SCHOOL ERP - PROFILE
+   ========================================================= */
+
+.gs-profile-wrapper {
+  position: relative;
+}
+
+.gs-profile-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 4px 8px 4px 4px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.gs-profile-button:hover {
+  background: #f8f9fc;
+}
+
+.gs-profile-avatar {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #5e72e4, #825ee4);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  box-shadow: 0 5px 15px rgba(94, 114, 228, 0.20);
+}
+
+.gs-profile-info {
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.2;
+}
+
+.gs-profile-info strong {
+  color: #344767;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.gs-profile-info small {
+  margin-top: 3px;
+  color: #8392ab;
+  font-size: 8px;
+}
+
+.gs-profile-arrow {
+  color: #8392ab;
+  font-size: 8px;
+  transition: transform 0.2s ease;
+}
+
+.gs-profile-arrow.rotate {
+  transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   PROFILE DROPDOWN
+   ========================================================= */
+
+.gs-profile-dropdown {
+  position: absolute;
+  top: 51px;
+  right: 0;
+  width: 285px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #edf0f5;
+  border-radius: 16px;
+  box-shadow: 0 18px 55px rgba(50, 50, 93, 0.16);
+  z-index: 3000;
+  animation: gsProfileDropdown 0.18s ease;
+}
+
+@keyframes gsProfileDropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-7px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Profile Header */
+
+.gs-profile-header {
+  display: flex;
+  align-items: center;
+  padding: 17px;
+  background: linear-gradient(
+    135deg,
+    #f7f8ff,
+    #ffffff
+  );
+}
+
+.gs-profile-large-avatar {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #5e72e4, #825ee4);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 7px 18px rgba(94, 114, 228, 0.22);
+}
+
+.gs-profile-header > div:last-child {
+  margin-left: 11px;
+}
+
+.gs-profile-header h6 {
+  margin: 0;
+  color: #344767;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gs-profile-header span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+  color: #8392ab;
+  font-size: 8px;
+}
+
+.gs-profile-header span i {
+  color: #2dce89;
+  font-size: 5px;
+}
+
+
+/* Divider */
+
+.gs-profile-divider {
+  height: 1px;
+  margin: 0;
+  background: #f0f1f5;
+}
+
+
+/* Menu Items */
+
+.gs-profile-menu-item,
+.gs-profile-logout {
+  width: 100%;
+  min-height: 60px;
+  padding: 9px 15px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  background: transparent;
+  text-decoration: none;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.gs-profile-menu-item:hover,
+.gs-profile-logout:hover {
+  background: #f8f9fc;
+}
+
+.gs-profile-menu-item > span:nth-child(2),
+.gs-profile-logout > span:nth-child(2) {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.gs-profile-menu-item strong,
+.gs-profile-logout strong {
+  color: #344767;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.gs-profile-menu-item small,
+.gs-profile-logout small {
+  margin-top: 3px;
+  color: #adb5bd;
+  font-size: 8px;
+}
+
+.gs-profile-menu-item > i,
+.gs-profile-logout > i {
+  color: #adb5bd;
+  font-size: 7px;
+}
+
+
+/* Menu Icons */
+
+.gs-profile-menu-icon {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  font-size: 11px;
+}
+
+.gs-profile-menu-icon.primary {
+  background: #eef0ff;
+  color: #5e72e4;
+}
+
+.gs-profile-menu-icon.settings {
+  background: #fff5e9;
+  color: #fb6340;
+}
+
+.gs-profile-menu-icon.danger {
+  background: #fff0f2;
+  color: #f5365c;
+}
+
+
+/* Logout */
+
+.gs-profile-logout strong {
+  color: #f5365c;
+}
+
+
+/* =========================================================
+   NOTIFICATION
+   ========================================================= */
+
+.gs-notification-wrapper {
+  position: relative;
+}
+
+.gs-notification-button {
+  position: relative;
+}
+
+.gs-notification-badge {
+  position: absolute;
+  top: -5px;
+  right: -7px;
+  min-width: 15px;
+  height: 15px;
+  padding: 0 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background: #f5365c;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  font-size: 7px;
+  font-weight: 800;
+}
+
+.gs-notification-dropdown {
+  position: absolute;
+  top: 38px;
+  right: 0;
+  width: 340px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #edf0f5;
+  border-radius: 16px;
+  box-shadow: 0 18px 55px rgba(50, 50, 93, 0.16);
+  z-index: 3000;
+  animation: gsProfileDropdown 0.18s ease;
+}
+
+.gs-notification-header {
+  padding: 15px 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #f0f1f5;
+}
+
+.gs-notification-header h6 {
+  margin: 0;
+  color: #344767;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gs-notification-header span {
+  display: block;
+  margin-top: 3px;
+  color: #8392ab;
+  font-size: 8px;
+}
+
+.gs-notification-header a {
+  color: #5e72e4;
+  font-size: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.gs-notification-item {
+  display: flex;
+  gap: 10px;
+  padding: 12px 17px;
+  text-decoration: none;
+  border-bottom: 1px solid #f3f4f7;
+  transition: background 0.2s ease;
+}
+
+.gs-notification-item:hover {
+  background: #f8f9ff;
+}
+
+.gs-notification-icon {
+  width: 35px;
+  height: 35px;
+  min-width: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 11px;
+}
+
+.gs-notification-icon.primary {
+  background: linear-gradient(135deg, #5e72e4, #825ee4);
+}
+
+.gs-notification-icon.success {
+  background: linear-gradient(135deg, #2dce89, #20c997);
+}
+
+.gs-notification-icon.warning {
+  background: linear-gradient(135deg, #fb6340, #fbb140);
+}
+
+.gs-notification-item > div:last-child {
+  min-width: 0;
+}
+
+.gs-notification-item strong {
+  display: block;
+  color: #344767;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.gs-notification-item p {
+  margin: 3px 0;
+  color: #8392ab;
+  font-size: 8px;
+}
+
+.gs-notification-item small {
+  color: #adb5bd;
+  font-size: 7px;
+}
+
+
+/* =========================================================
+   LOGOUT MODAL
+   ========================================================= */
+
+.gs-logout-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(5px);
+}
+
+.gs-logout-modal {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px 27px 24px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 25px 70px rgba(15, 23, 42, 0.22);
+  animation: gsLogoutModal 0.22s ease;
+}
+
+@keyframes gsLogoutModal {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.gs-logout-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 31px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 8px;
+  background: #f8f9fc;
+  color: #8392ab;
+  cursor: pointer;
+}
+
+.gs-logout-close:hover {
+  background: #fff0f2;
+  color: #f5365c;
+}
+
+.gs-logout-modal-icon {
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: #fff0f2;
+  color: #f5365c;
+  font-size: 23px;
+}
+
+.gs-logout-modal h5 {
+  margin: 0;
+  color: #344767;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.gs-logout-modal p {
+  margin: 9px auto 23px;
+  color: #8392ab;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.gs-logout-modal p strong {
+  color: #344767;
+}
+
+.gs-logout-actions {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+.gs-logout-cancel,
+.gs-logout-confirm {
+  height: 40px;
+  padding: 0 19px;
+  border-radius: 9px;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.gs-logout-cancel {
+  border: 1px solid #e9ecef;
+  background: #ffffff;
+  color: #67748e;
+}
+
+.gs-logout-confirm {
+  border: 0;
+  background: linear-gradient(135deg, #f5365c, #f56075);
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(245, 54, 92, 0.22);
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 575.98px) {
+
+  .gs-profile-dropdown {
+    position: fixed;
+    top: 70px;
+    right: 10px;
+    left: 10px;
+    width: auto;
+  }
+
+  .gs-notification-dropdown {
+    position: fixed;
+    top: 70px;
+    right: 10px;
+    left: 10px;
+    width: auto;
+  }
+
+  .gs-logout-modal {
+    max-width: 350px;
+    padding: 27px 20px 22px;
+  }
+
+}
+
+
+/* =========================================================
+   GS NAVBAR - MOBILE LEFT MENU
+   ========================================================= */
+
+.gs-navbar-left {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+
+/* Mobile Menu Button */
+.gs-mobile-menu-btn {
+  width: 42px;
+  height: 42px;
+
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+
+  margin-right: 12px;
+
+  border: 0;
+  border-radius: 10px;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  padding: 0;
+}
+
+
+/* Hamburger Lines */
+.gs-mobile-menu-btn span {
+  width: 22px;
+  height: 2px;
+
+  display: block;
+
+  border-radius: 10px;
+
+  background-color: #344767;
+
+  transition: all 0.25s ease;
+}
+
+
+/* Hover */
+.gs-mobile-menu-btn:hover {
+  background: rgba(94, 114, 228, 0.08);
+}
+
+.gs-mobile-menu-btn:hover span {
+  background-color: #5e72e4;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 1199.98px) {
+
+  #navbarBlur {
+    margin-left: 12px !important;
+    margin-right: 12px !important;
+  }
+
+
+  .gs-mobile-menu-btn {
+    display: flex;
+  }
+
+
+  .gs-navbar-left {
+    flex: 1;
+  }
+
+
+  .gs-navbar-left nav {
+    min-width: 0;
+  }
+
+
+  .gs-navbar-left .breadcrumb {
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+
+  .gs-navbar-left .breadcrumb-item {
+    font-size: 12px;
+  }
+
+
+  .gs-navbar-left h6 {
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+
+  /* Right controls stay on right */
+  #navbar {
+    flex: 0 0 auto;
+  }
+
+
+  #navbar .navbar-nav {
+    flex-direction: row !important;
+    align-items: center;
+  }
+
+
+  /* Search hidden on mobile */
+  #navbar .input-group {
+    display: none !important;
+  }
+
+
+  /* Profile text hidden */
+  .gs-profile-info {
+    display: none !important;
+  }
+
+
+  .gs-profile-button {
+    padding: 0 !important;
+  }
+
+
+  .gs-profile-arrow {
+    display: none;
+  }
+}
+
+
+/* Small Mobile */
+@media (max-width: 575.98px) {
+
+  #navbarBlur {
+    margin-left: 8px !important;
+    margin-right: 8px !important;
+  }
+
+
+  .container-fluid {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+
+  .gs-mobile-menu-btn {
+    width: 38px;
+    height: 38px;
+    margin-right: 8px;
+  }
+
+
+  .gs-mobile-menu-btn span {
+    width: 20px;
+  }
+
+
+  .gs-navbar-left h6 {
+    font-size: 14px;
+  }
+
+
+  .gs-navbar-left .breadcrumb {
+    display: none;
+  }
+
+
+  .gs-profile-avatar {
+    width: 36px !important;
+    height: 36px !important;
+  }
+
+
+  .navbar-nav .nav-item.px-3 {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+}
+
+/* =========================================================
+   ALUMNI MODAL
+========================================================= */
+
+.alumni-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  overflow: hidden;
+}
+
+
+.alumni-modal {
+  width: 100%;
+  max-width: 900px;
+
+  max-height: calc(100vh - 40px);
+
+  background: #ffffff;
+
+  border-radius: 1rem;
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+
+/* Add/Edit */
+
+.alumni-form-modal {
+  max-width: 1050px;
+}
+
+
+/* View */
+
+.alumni-view-modal {
+  max-width: 900px;
+}
+
+
+/* Delete */
+
+.alumni-delete-modal {
+  max-width: 480px;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.alumni-modal-header {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 1.25rem 1.5rem;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #e9ecef;
+}
+
+
+/* =========================================================
+   MODAL BODY
+========================================================= */
+
+.alumni-modal-body {
+  flex: 1 1 auto;
+
+  min-height: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 1.5rem;
+
+  -webkit-overflow-scrolling: touch;
+
+  overscroll-behavior: contain;
+}
+
+
+/* Scrollbar */
+
+.alumni-modal-body::-webkit-scrollbar {
+  width: 7px;
+}
+
+.alumni-modal-body::-webkit-scrollbar-track {
+  background: #f1f2f4;
+}
+
+.alumni-modal-body::-webkit-scrollbar-thumb {
+  background: #c7cbd1;
+  border-radius: 10px;
+}
+
+.alumni-modal-body::-webkit-scrollbar-thumb:hover {
+  background: #aeb4bc;
+}
+
+
+/* =========================================================
+   MODAL FOOTER
+========================================================= */
+
+.alumni-modal-footer {
+  flex-shrink: 0;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 1rem 1.5rem;
+
+  background: #ffffff;
+
+  border-top: 1px solid #e9ecef;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767.98px) {
+
+  .alumni-modal-overlay {
+    align-items: flex-end;
+
+    padding: 10px;
+  }
+
+  .alumni-modal {
+    max-height: calc(100vh - 20px);
+
+    border-radius: 1rem;
+  }
+
+  .alumni-form-modal,
+  .alumni-view-modal,
+  .alumni-delete-modal {
+    max-width: 100%;
+  }
+
+  .alumni-modal-header {
+    padding: 1rem;
+  }
+
+  .alumni-modal-body {
+    padding: 1rem;
+  }
+
+  .alumni-modal-footer {
+    padding: 1rem;
+
+    flex-wrap: wrap;
+  }
+
+  .alumni-modal-footer .btn {
+    flex: 1;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 575.98px) {
+
+  .alumni-modal-overlay {
+    padding: 0;
+  }
+
+  .alumni-modal {
+    width: 100%;
+
+    max-height: 100vh;
+
+    border-radius: 0;
+  }
+
+  .alumni-modal-header {
+    padding: 1rem;
+  }
+
+  .alumni-modal-body {
+    padding: 1rem;
+  }
+
+  .alumni-modal-footer {
+    padding: 1rem;
+  }
+
+}
+/* =========================================================
+   PARENTS PAGE
+========================================================= */
+
+.parents-page {
+  width: 100%;
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.parent-stat-icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7928ca,
+    #ff0080
+  );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.parent-stat-icon i {
+  font-size: 20px;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.parents-table-card {
+  overflow: visible;
+}
+
+
+.parents-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: visible;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+.parents-table-wrapper table {
+  min-width: 900px;
+}
+
+
+.parent-avatar {
+  width: 42px;
+  height: 42px;
+
+  min-width: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #7928ca,
+    #ff0080
+  );
+
+  color: #ffffff;
+}
+
+
+.parent-avatar i {
+  font-size: 18px;
+}
+
+
+.parent-children-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+
+.parent-child-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 5px 9px;
+
+  border-radius: 8px;
+
+  background: #f3f4f6;
+
+  color: #344767;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================================
+   ACTION MENU
+========================================================= */
+
+.parent-action-wrapper {
+  position: relative;
+
+  display: inline-flex;
+}
+
+
+.parent-action-button {
+  width: 36px;
+  height: 36px;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  border-radius: 8px;
+
+  color: #67748e;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+
+.parent-action-button:hover {
+  background: #f3f4f6;
+  color: #344767;
+}
+
+
+.parent-action-menu {
+  position: absolute;
+
+  top: calc(100% + 5px);
+  right: 0;
+
+  z-index: 2000;
+
+  min-width: 160px;
+
+  padding: 7px;
+
+  background: #ffffff;
+
+  border-radius: 10px;
+
+  border: 1px solid #e9ecef;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+.parent-action-menu button {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  border: 0;
+  outline: none;
+
+  background: transparent;
+
+  padding: 9px 10px;
+
+  border-radius: 7px;
+
+  color: #344767;
+
+  font-size: 13px;
+
+  text-align: left;
+
+  cursor: pointer;
+}
+
+
+.parent-action-menu button:hover {
+  background: #f6f6f6;
+}
+
+
+.parent-action-menu button i {
+  width: 17px;
+}
+
+
+.parent-action-divider {
+  height: 1px;
+
+  background: #e9ecef;
+
+  margin: 5px 0;
+}
+
+
+/* =========================================================
+   PAGINATION
+========================================================= */
+
+.parents-pagination {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+
+  padding: 20px 24px 0;
+}
+
+
+/* =========================================================
+   MODAL OVERLAY
+========================================================= */
+
+.parent-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  z-index: 99999;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(
+    15,
+    23,
+    42,
+    0.65
+  );
+
+  overflow: hidden;
+
+  overscroll-behavior: contain;
+
+  isolation: isolate;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.parent-modal {
+  position: relative;
+
+  width: 100%;
+
+  max-width: 900px;
+
+  height: auto;
+
+  max-height: calc(
+    100vh - 40px
+  );
+
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 25px 70px rgba(
+      0,
+      0,
+      0,
+      0.25
+    );
+
+  display: flex;
+
+  flex-direction: column;
+
+  overflow: hidden;
+
+  isolation: isolate;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.parent-modal-header {
+  flex: 0 0 auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  min-height: 78px;
+
+  padding: 18px 24px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #edf0f2;
+
+  position: relative;
+
+  z-index: 3;
+}
+
+
+.parent-modal-header h5 {
+  font-weight: 700;
+}
+
+
+.parent-modal-close {
+  width: 38px;
+  height: 38px;
+
+  flex: 0 0 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  outline: none;
+
+  border-radius: 9px;
+
+  background: #f5f6f8;
+
+  color: #67748e;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+
+.parent-modal-close:hover {
+  background: #eaecf0;
+
+  color: #344767;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.parent-modal-form {
+  min-height: 0;
+
+  flex: 1 1 auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   MODAL BODY
+   THIS IS THE ONLY SCROLLABLE AREA
+========================================================= */
+
+.parent-modal-body {
+  min-height: 0;
+
+  flex: 1 1 auto;
+
+  width: 100%;
+
+  padding: 24px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  overscroll-behavior: contain;
+
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    #cbd5e1
+    transparent;
+}
+
+
+/* Chrome / Edge / Safari */
+
+.parent-modal-body::-webkit-scrollbar {
+  width: 7px;
+}
+
+
+.parent-modal-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+
+.parent-modal-body::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+
+  border-radius: 10px;
+}
+
+
+.parent-modal-body::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+/* =========================================================
+   MODAL FOOTER
+========================================================= */
+
+.parent-modal-footer {
+  flex: 0 0 auto;
+
+  display: flex;
+
+  justify-content: flex-end;
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-height: 72px;
+
+  padding: 14px 24px;
+
+  background: #ffffff;
+
+  border-top: 1px solid #edf0f2;
+
+  position: relative;
+
+  z-index: 3;
+}
+
+
+/* =========================================================
+   FORM ELEMENTS
+========================================================= */
+
+.parent-modal .form-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  color: #344767;
+}
+
+
+.parent-modal .form-control,
+.parent-modal .form-select {
+  width: 100%;
+
+  min-height: 43px;
+
+  border-radius: 8px;
+
+  border: 1px solid #d2d6da;
+
+  box-shadow: none;
+}
+
+
+.parent-modal textarea.form-control {
+  min-height: auto;
+
+  resize: vertical;
+}
+
+
+.parent-modal .form-control:focus,
+.parent-modal .form-select:focus {
+  border-color: #7928ca;
+
+  box-shadow:
+    0 0 0 2px
+    rgba(
+      121,
+      40,
+      202,
+      0.08
+    );
+}
+
+
+/* =========================================================
+   VIEW MODAL
+========================================================= */
+
+.parent-view-modal {
+  max-width: 950px;
+}
+
+
+.parent-view-avatar {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex: 0 0 48px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #7928ca,
+    #ff0080
+  );
+
+  color: #ffffff;
+}
+
+
+.parent-view-avatar i {
+  font-size: 21px;
+}
+
+
+.parent-view-section {
+  padding: 18px;
+
+  border: 1px solid #edf0f2;
+
+  border-radius: 12px;
+
+  background: #fafbfc;
+}
+
+
+.parent-section-title {
+  font-size: 13px;
+
+  font-weight: 700;
+
+  color: #344767;
+
+  margin-bottom: 14px;
+}
+
+
+.parent-info-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 52px;
+}
+
+
+.parent-info-icon {
+  width: 38px;
+  height: 38px;
+
+  min-width: 38px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #f3f4f6;
+
+  color: #7928ca;
+}
+
+
+.parent-info-icon i {
+  font-size: 15px;
+}
+
+
+.parent-students-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+.parent-students-table-wrapper table {
+  min-width: 650px;
+}
+
+
+.parent-students-table-wrapper th {
+  font-size: 10px;
+
+  text-transform: uppercase;
+
+  color: #8392ab;
+
+  font-weight: 700;
+
+  padding: 10px;
+}
+
+
+.parent-students-table-wrapper td {
+  padding: 12px 10px;
+
+  vertical-align: middle;
+}
+
+
+.student-mini-avatar {
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #f3f4f6;
+
+  color: #7928ca;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .parent-modal-overlay {
+    padding: 8px;
+
+    align-items: center;
+  }
+
+
+  .parent-modal {
+    width: 100%;
+
+    max-width: 100%;
+
+    max-height: calc(
+      100vh - 16px
+    );
+
+    border-radius: 14px;
+  }
+
+
+  .parent-modal-header {
+    min-height: 65px;
+
+    padding: 14px 16px;
+  }
+
+
+  .parent-modal-body {
+    padding: 18px 16px;
+  }
+
+
+  .parent-modal-footer {
+    min-height: 65px;
+
+    padding: 12px 16px;
+  }
+
+
+  .parent-modal-footer .btn {
+    flex: 1;
+  }
+
+
+  .parent-modal-header h5 {
+    font-size: 16px;
+  }
+
+
+  .parent-modal-header p {
+    font-size: 11px;
+  }
+
+
+  .parents-pagination {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    padding: 18px;
+  }
+
+
+  .parents-pagination > div:last-child {
+    display: flex;
+
+    width: 100%;
+  }
+
+
+  .parents-pagination button {
+    flex: 1;
+  }
+
+
+  .parent-action-menu {
+    right: 0;
+
+    position: fixed;
+
+    margin-top: 35px;
+  }
+
+
+  .parent-view-section {
+    padding: 14px;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .parent-modal-header {
+    gap: 10px;
+  }
+
+
+  .parent-modal-body {
+    padding: 16px 13px;
+  }
+
+
+  .parent-modal-footer {
+    gap: 7px;
+  }
+
+
+  .parent-modal-footer .btn {
+    font-size: 12px;
+
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+
+  .parent-view-avatar {
+    width: 40px;
+    height: 40px;
+
+    flex-basis: 40px;
+  }
+
+
+  .parent-info-item {
+    align-items: flex-start;
+  }
+
+}
